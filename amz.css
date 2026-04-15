@@ -19,21 +19,13 @@
     width: 110px;
 }
 
-/* .logo{
-    background-image: url(pictures\amazon\ logo.jpeg);
-    background-size: cover;
-    height: 40px;
-    width: 100%;
-    margin-top: 5px;
-} */
-
 .border{
     border: 2px solid transparent;
 }
 
-.border:hover{
+/* .border:hover{
     border: 1px solid white;
-}
+} */
 
 .nav-address{
     height: 45px;
